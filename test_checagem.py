@@ -59,7 +59,7 @@ class TestChecagem(unittest.TestCase):
                 app.text_input[0].set_value(URL)
                 app.button[0].click().run()
         self.assertEqual(len(app.exception), 0)
-        self.assertTrue(any("Há indícios de que seja uma alegação falsa" in m.value and "Boatos.org" in m.value for m in app.markdown))
+        self.assertTrue(any("Há indícios de que seja uma alegação falsa" in m.value for m in app.markdown))
         self.assertFalse(app.warning)
         self.assertFalse(app.metric)
         self.assertFalse(any("Há indícios de que seja verdadeira" in m.value for m in app.markdown))

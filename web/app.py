@@ -28,7 +28,7 @@ def mostrar_checagem(checagem):
     classe = "falsa" if checagem["rotulo"] == "fake" else "verdadeira"
     st.markdown(
         f'<section class="resultado {classe}" role="status"><div>'
-        f'<p>Conclusão publicada pelo Boatos.org</p><h2>{rotulo}</h2>'
+        f'<h2>{rotulo}</h2>'
         '</div></section>', unsafe_allow_html=True,
     )
     st.caption("Alegação examinada pela fonte:")
