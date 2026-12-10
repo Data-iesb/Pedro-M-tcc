@@ -46,8 +46,6 @@ def mostrar_consulta(resultado):
                         unsafe_allow_html=True)
             st.text(fonte['alegacao'])
             st.link_button('Ler a notícia no G1', fonte['url'])
-            st.caption('O texto corresponde a uma publicação do G1. Este indício vem da fonte; '
-                       'não é uma previsão do SVM nem uma garantia de veracidade.')
             return
         st.caption('Checagem encontrada a partir do texto informado.')
         mostrar_checagem(resultado['checagem'])
